@@ -1,0 +1,101 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'RD'
+Slack : -4.880
+TNS   : -26.615
+
+Type  : Slow 1100mV 85C Model Setup 'CLK'
+Slack : -1.775
+TNS   : -54.745
+
+Type  : Slow 1100mV 85C Model Hold 'CLK'
+Slack : -1.079
+TNS   : -2.859
+
+Type  : Slow 1100mV 85C Model Hold 'RD'
+Slack : 1.401
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'CLK'
+Slack : -0.724
+TNS   : -42.299
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'RD'
+Slack : 0.367
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'RD'
+Slack : -4.965
+TNS   : -27.122
+
+Type  : Slow 1100mV 0C Model Setup 'CLK'
+Slack : -1.680
+TNS   : -51.034
+
+Type  : Slow 1100mV 0C Model Hold 'CLK'
+Slack : -1.144
+TNS   : -3.092
+
+Type  : Slow 1100mV 0C Model Hold 'RD'
+Slack : 1.222
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'CLK'
+Slack : -0.724
+TNS   : -42.258
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'RD'
+Slack : 0.359
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'RD'
+Slack : -2.098
+TNS   : -8.751
+
+Type  : Fast 1100mV 85C Model Setup 'CLK'
+Slack : -0.760
+TNS   : -2.748
+
+Type  : Fast 1100mV 85C Model Hold 'CLK'
+Slack : -0.561
+TNS   : -1.115
+
+Type  : Fast 1100mV 85C Model Hold 'RD'
+Slack : 0.574
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'CLK'
+Slack : -0.091
+TNS   : -3.338
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'RD'
+Slack : 0.057
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'RD'
+Slack : -1.902
+TNS   : -7.826
+
+Type  : Fast 1100mV 0C Model Setup 'CLK'
+Slack : -0.664
+TNS   : -1.911
+
+Type  : Fast 1100mV 0C Model Hold 'CLK'
+Slack : -0.544
+TNS   : -1.082
+
+Type  : Fast 1100mV 0C Model Hold 'RD'
+Slack : 0.490
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'CLK'
+Slack : -0.088
+TNS   : -3.242
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'RD'
+Slack : 0.051
+TNS   : 0.000
+
+------------------------------------------------------------

@@ -1,0 +1,97 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "EMPTY",
+					"strict" : false
+				},
+				{
+					"name" : "FULL",
+					"strict" : false
+				},
+				{
+					"name" : "R_DATA[0]",
+					"strict" : false
+				},
+				{
+					"name" : "R_DATA[1]",
+					"strict" : false
+				},
+				{
+					"name" : "R_DATA[2]",
+					"strict" : false
+				},
+				{
+					"name" : "R_DATA[3]",
+					"strict" : false
+				},
+				{
+					"name" : "R_DATA[4]",
+					"strict" : false
+				},
+				{
+					"name" : "R_DATA[5]",
+					"strict" : false
+				},
+				{
+					"name" : "R_DATA[6]",
+					"strict" : false
+				},
+				{
+					"name" : "R_DATA[7]",
+					"strict" : false
+				},
+				{
+					"name" : "WR",
+					"strict" : false
+				},
+				{
+					"name" : "CLK",
+					"strict" : false
+				},
+				{
+					"name" : "RESET",
+					"strict" : false
+				},
+				{
+					"name" : "RD",
+					"strict" : false
+				},
+				{
+					"name" : "W_DATA[0]",
+					"strict" : false
+				},
+				{
+					"name" : "W_DATA[1]",
+					"strict" : false
+				},
+				{
+					"name" : "W_DATA[2]",
+					"strict" : false
+				},
+				{
+					"name" : "W_DATA[3]",
+					"strict" : false
+				},
+				{
+					"name" : "W_DATA[4]",
+					"strict" : false
+				},
+				{
+					"name" : "W_DATA[5]",
+					"strict" : false
+				},
+				{
+					"name" : "W_DATA[6]",
+					"strict" : false
+				},
+				{
+					"name" : "W_DATA[7]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
